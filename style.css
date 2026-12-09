@@ -148,3 +148,13 @@ details p{color:var(--muted);margin-top:10px;max-width:62ch}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 
 .menu a[aria-current="page"]{color:var(--chili);background:var(--surface);font-weight:700}
+
+.ph{background:var(--surface);border:2px dashed var(--line);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:.9rem;padding:12px}
+.ph.img{aspect-ratio:4/3}.ph.vid{aspect-ratio:16/9;border-radius:20px;font-size:1.1rem}.ph small{font-size:.78rem;opacity:.8}
+.item.fav .ph{background:rgba(255,246,238,.1);border-color:rgba(255,246,238,.35);color:rgba(255,246,238,.85)}
+.price{font-family:var(--serif);font-size:1.15rem;margin-top:auto}
+.fcard{display:grid;gap:16px;max-width:560px;margin-top:24px}
+.fcard label{display:grid;gap:6px;font-weight:700;font-size:.95rem}
+.fcard input,.fcard select,.fcard textarea{font:inherit;font-weight:400;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.fcard button{justify-self:start;border:0;cursor:pointer}
+.map{width:100%;height:360px;border:0;border-radius:20px;margin-top:24px}

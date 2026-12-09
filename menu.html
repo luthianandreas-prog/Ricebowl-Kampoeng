@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Menu – Rice Bowl Sambal Kampoeng</title>
+<meta name="description" content="Tujuh pilihan lauk rice bowl dengan sambal kampung: cumi asin, tongkol suwir, ayam suwir, teri balado, dan lainnya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav aria-label="Navigasi utama">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M3 12h20a10 10 0 0 1-20 0z" fill="#fff6ee"/><circle cx="13" cy="9" r="4.5" fill="#e08a4a"/></svg></span>
+      <span>Rice Bowl<small>Sambal Kampoeng</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h16M3 11h16M3 16h16"/></svg>
+    </button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="menu.html" aria-current="page">Menu</a></li>
+      <li><a href="testimoni.html">Testimoni</a></li>
+      <li><a href="tentang-kami.html">Tentang Kami</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="page">
+<div class="phead"><div class="wrap"><small>Halaman 2</small><h1>Menu</h1><p>Tujuh pilihan lauk dengan sambal kampung yang gurih dan pedas.</p></div></div>
+<section>
+  <div class="wrap">
+    <div class="menu-head">
+      <div>
+        <h2>Pilih lauk favoritmu</h2>
+        <p class="lead">Semua varian disajikan dengan sambal kampung yang gurih dan pedas.</p>
+      </div>
+    </div>
+    <div class="chips" role="group" aria-label="Filter menu"><button class="chip" data-f="all" aria-pressed="true">Semua</button><button class="chip" data-f="fav" aria-pressed="false">Paling diminati</button><button class="chip" data-f="pedas" aria-pressed="false">Pedas</button><button class="chip" data-f="ringan" aria-pressed="false">Kurang pedas</button></div>
+    <div class="grid">
+      <article class="item fav" data-k="fav pedas"><span class="tag">Paling diminati</span><h3>Cumi Asin Pedas</h3><p>Cumi asin berpadu sambal pedas yang menggugah selera.</p></article>
+      <article class="item fav" data-k="fav pedas"><span class="tag">Paling diminati</span><h3>Tongkol Suwir Pedas</h3><p>Tongkol dikukus, disuwir, lalu digoreng dan dibalut sambal.</p></article>
+      <article class="item fav" data-k="fav pedas"><span class="tag">Paling diminati</span><h3>Ayam Suwir Pedas</h3><p>Ayam suwir berbumbu pedas, favorit untuk makan siang.</p></article>
+      <article class="item" data-k="pedas"><h3>Teri Palembang Balado</h3><p>Teri gurih dengan bumbu balado khas.</p></article>
+      <article class="item" data-k="ringan"><h3>Ayam Katsu</h3><p>Ayam berbalut tepung renyah untuk yang tidak terlalu suka pedas.</p></article>
+      <article class="item" data-k="ringan"><h3>Ayam Black Pepper</h3><p>Ayam dengan saus lada hitam yang harum.</p></article>
+      <article class="item" data-k="pedas"><h3>Mie Goreng Pedas</h3><p>Mie goreng pedas untuk variasi pilihan makan.</p></article>
+    </div>
+    <div class="soon"><b>Sedang kami siapkan:</b> Ayam Geprek dan Ayam Penyet dengan sambal kampung.</div>
+    <div class="next"><a href="index.html">← Beranda</a><a href="testimoni.html">Testimoni →</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="site">© 2026 Rice Bowl Sambal Kampoeng · Rasanya bikin ketagihan</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
